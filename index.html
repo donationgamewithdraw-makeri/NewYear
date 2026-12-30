@@ -1,0 +1,1165 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Новогодние открытки 2027 🎄</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  box-sizing: border-box;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0d1b3d;
+  color: #f4f8ff;
+  font: 22px/1.5 Nunito, sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+main {
+  max-width: 460px;
+  margin: auto;
+  padding: 20px 16px 40px;
+  position: relative;
+}
+
+h1, h2 {
+  font-family: Lobster, cursive;
+  font-weight: 400;
+  margin: .4em 0;
+  color: #ffd76a;
+}
+
+h1 {
+  font-size: 38px;
+}
+
+h2 {
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+button, textarea {
+  font: inherit;
+  border-radius: 14px;
+  border: 2px solid #ffffff44;
+  background: #ffffff14;
+  color: inherit;
+  padding: 10px 14px;
+}
+
+button {
+  cursor: pointer;
+  min-height: 58px;
+  font-weight: 700;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: wait;
+}
+
+#names button {
+  width: 100%;
+  font-size: 26px;
+}
+
+#themes button {
+  flex: 1 1 40%;
+}
+
+button[aria-pressed="true"] {
+  border-color: #ffd76a;
+  background: #ffd76a33;
+}
+
+.go {
+  background: #d7263d;
+  border-color: #ffd76a;
+  font-weight: 700;
+  width: 100%;
+  margin-top: 14px;
+  font-size: 24px;
+  min-height: 70px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+textarea {
+  width: 100%;
+  min-height: 160px;
+  background: #fff;
+  color: #111;
+  resize: vertical;
+}
+
+.card {
+  border-radius: 22px;
+  padding: 24px 18px;
+  margin: 14px 0;
+  border: 4px double #ffd76a;
+  color: #fff;
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.t0 { background: #14573a; }
+.t1 { background: #1c3f8f; }
+.t2 { background: #a8480c; }
+.t3 { background: #8f1230; }
+
+.deco {
+  font-size: 30px;
+  white-space: normal;
+}
+
+.from {
+  font: 24px Lobster, cursive;
+  margin-top: 12px;
+}
+
+.snow {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  animation: fall linear infinite;
+  opacity: .6;
+  z-index: 1;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
+}
+
+#show {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  padding:
+    calc(12px + env(safe-area-inset-top, 0px))
+    12px
+    calc(12px + env(safe-area-inset-bottom, 0px));
+  background: radial-gradient(circle at 50% 0, #2b4a8f, #070f26 75%);
+  touch-action: pan-y;
+  user-select: none;
+}
+
+#slide {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+#slide .card {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  justify-content: flex-start;
+  overflow: hidden;
+  padding: 2vh 16px;
+  border: 4px double #ffd76a;
+  box-shadow: inset 0 0 70px #0007;
+}
+
+#slide .card > * {
+  flex-shrink: 0;
+}
+
+#slide .deco {
+  font-size: clamp(20px, 9vmin, 56px);
+  line-height: 1.2;
+}
+
+#slide .card .txt {
+  margin: auto 0;
+  padding: 1vh 0;
+  line-height: 1.3;
+  font: clamp(28px, 7vmin, 60px)/1.35 Lobster, cursive;
+}
+
+#slide .long .txt {
+  font: clamp(19px, 4.5vmin, 36px)/1.45 Nunito, sans-serif;
+}
+
+#slide .from {
+  align-self: center;
+  background: #ffd76a;
+  color: #5a0b1c;
+  border-radius: 99px;
+  padding: 0 24px;
+  font-size: clamp(18px, 7vmin, 40px);
+}
+
+.flurry {
+  position: fixed;
+  z-index: 7;
+  pointer-events: none;
+  color: #fff;
+}
+
+#stop {
+  position: absolute;
+  right: 20px;
+  top: calc(20px + env(safe-area-inset-top, 0px));
+  z-index: 8;
+}
+
+#rotate {
+  margin: 8px 0 0;
+  font-size: 15px;
+  opacity: .8;
+}
+
+@media (orientation: landscape) {
+  #rotate { display: none; }
+}
+
+.editing h1,
+.editing #clock {
+  display: none;
+}
+
+.editing main {
+  padding: 6px 12px;
+}
+
+#edit {
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+#edit h2 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+#edit textarea {
+  display: block;
+  height: 32vh;
+  min-height: 110px;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+#edit #themes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+  gap: 18px;
+  margin: 18px 0;
+}
+
+#edit #themes button {
+  width: min(34vw, 17vh, 140px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  font-size: min(14vw, 7vh, 60px);
+  padding: 0;
+  border-width: 4px;
+}
+
+#edit #themes button[aria-pressed="true"] {
+  border-color: #ffd76a;
+  box-shadow: 0 0 0 6px #ffd76a;
+  transform: scale(1.06);
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
+#edit .nav button {
+  flex: 1;
+  margin: 6px 0 0;
+  min-height: 64px;
+  font-size: 24px;
+}
+
+body:not(.editing) main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+[hidden] {
+  display: none !important;
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+<h1>С Новым 2027 годом! 🎄</h1>
+
+<p id="clock"></p>
+<p id="status">Загружаем открытки…</p>
+
+<section id="pick" hidden>
+  <h2>Нажмите на своё имя 👇</h2>
+  <div class="row" id="names"></div>
+</section>
+
+<section id="edit" hidden>
+
+  <div id="s1">
+    <button id="back">← Это не я</button>
+
+    <h2 id="hello"></h2>
+
+    <textarea
+      id="text"
+      maxlength="600"
+      placeholder="Напишите поздравление здесь"
+      aria-label="Поздравление"
+    ></textarea>
+
+    <div class="nav">
+      <button class="go" id="to2">Дальше →</button>
+    </div>
+  </div>
+
+  <div id="s2" hidden>
+    <h2>Выберите картинку</h2>
+
+    <div id="themes" class="row"></div>
+
+    <div class="nav">
+      <button id="to1">← Назад</button>
+      <button class="go" id="to3">Дальше →</button>
+    </div>
+  </div>
+
+  <div id="s3" hidden>
+    <h2>Всё верно?</h2>
+
+    <div id="preview"></div>
+
+    <div class="nav">
+      <button id="again">← Назад</button>
+      <button class="go" id="save">Подтвердить ✓</button>
+    </div>
+
+    <p>Потом изменить нельзя</p>
+  </div>
+
+  <p id="msg" role="status"></p>
+
+</section>
+
+<section id="done" class="card t3" role="status" hidden>
+
+  <svg viewBox="0 0 100 100" width="110" height="110"
+       aria-hidden="true" style="align-self:center">
+
+    <circle cx="50" cy="50" r="46"
+            fill="#1f9d5c" stroke="#ffd76a" stroke-width="5"/>
+
+    <path d="M28 52l15 15 30-32"
+          fill="none" stroke="#fff" stroke-width="10"
+          stroke-linecap="round" stroke-linejoin="round"/>
+
+  </svg>
+
+  <h2>Спасибо, открытка отправлена!</h2>
+
+</section>
+
+<section id="show" hidden>
+
+  <button id="stop">Пауза</button>
+
+  <div id="slide" aria-live="polite"></div>
+
+  <p id="rotate">Поверните телефон боком</p>
+
+</section>
+
+</main>
+
+<!-- Firebase SDK -->
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script>
+
+// ==========================================
+// FIREBASE CONFIGURATION
+// ==========================================
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCgVZXPnOGF5eXc0f3gvkh3xqWFH4O8TmI",
+  authDomain: "newyear2027-af01a.firebaseapp.com",
+  projectId: "newyear2027-af01a",
+  storageBucket: "newyear2027-af01a.firebasestorage.app",
+  messagingSenderId: "689516135586",
+  appId: "1:689516135586:web:fd632e72b76fd2237743fb",
+  measurementId: "G-T6C1MG4HKH"
+};
+
+// ==========================================
+// SETTINGS
+// ==========================================
+
+const NAMES = [
+  "Игнат",
+  "Таня Давыдова",
+  "Татьяна Кузнецова",
+  "Людмила",
+  "Василий",
+  "Мая",
+  "Роберт",
+  "Назар",
+  "Ирина Давыдова"
+];
+
+const THEMES = [
+  "Ёлка",
+  "Снежная ночь",
+  "Мандарины",
+  "Праздник"
+];
+
+const THEME_ICONS = ["🎄", "❄️", "🍊", "🎅"];
+
+const MIDNIGHT = Date.parse("2027-01-01T00:00:00+07:00");
+
+const $ = id => document.getElementById(id);
+
+// ==========================================
+// APPLICATION STATE
+// ==========================================
+
+let db = null;
+let cards = {};
+let me = null;
+let theme = 0;
+let deco = ["🎄"];
+
+let slide = 0;
+let paused = false;
+let ready = false;
+let sending = false;
+let done = false;
+
+let shown = "";
+let since = 0;
+let startX = null;
+
+// ==========================================
+// HELPERS
+// ==========================================
+
+const isShow = () =>
+  Date.now() >= MIDNIGHT ||
+  location.hash === "#preview";
+
+function btn(box, label, fn) {
+  const b = document.createElement("button");
+
+  b.textContent = label;
+  b.onclick = () => fn(b);
+
+  $(box).append(b);
+
+  return b;
+}
+
+// ==========================================
+// CREATE POSTCARD
+// ==========================================
+
+function card(c, name) {
+
+  const d = document.createElement("div");
+
+  const color = [0, 1, 2, 3].includes(Number(c.theme))
+    ? Number(c.theme)
+    : 0;
+
+  d.className = "card t" + color;
+
+  const add = (cls, t) => {
+    const e = document.createElement("div");
+
+    e.className = cls;
+    e.textContent = t;
+
+    d.append(e);
+  };
+
+  add("txt", String(c.text || "Здесь будет ваш текст"));
+
+  add("from", "От: " + name);
+
+  return d;
+}
+
+// ==========================================
+// PREVIEW
+// ==========================================
+
+function preview() {
+
+  $("preview").replaceChildren(
+    card(
+      {
+        text: $("text").value,
+        theme,
+        deco
+      },
+      me === null ? "" : NAMES[me]
+    )
+  );
+
+  [...$("themes").children].forEach((b, i) => {
+    b.setAttribute("aria-pressed", i === theme);
+  });
+}
+
+// ==========================================
+// OPEN EDITOR
+// ==========================================
+
+function open(i) {
+
+  me = i;
+
+  const c = cards["p" + i] || {};
+
+  $("text").value = c.text || "";
+
+  theme = Number.isInteger(c.theme) ? c.theme : 0;
+
+  deco = c.deco || ["🎄"];
+
+  $("hello").textContent =
+    NAMES[i] + ", ваша открытка";
+
+  $("msg").textContent = "";
+
+  go(1);
+
+  view();
+}
+
+// ==========================================
+// SNOW ANIMATION
+// ==========================================
+
+function flurry(dir) {
+
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return;
+  }
+
+  for (let i = 0; i < 50; i++) {
+
+    const f = document.createElement("span");
+
+    f.className = "flurry";
+    f.textContent = "❄";
+
+    f.style.cssText =
+      `left:${Math.random() * 100}vw;
+       top:${Math.random() * 100}vh;
+       font-size:${12 + Math.random() * 30}px`;
+
+    document.body.append(f);
+
+    f.animate(
+      [
+        {
+          transform: `translateX(${dir * 60}vw)`,
+          opacity: 0
+        },
+        { opacity: 1 },
+        {
+          transform: `translateX(${-dir * 60}vw) rotate(360deg)`,
+          opacity: 0
+        }
+      ],
+      {
+        duration: 900 + Math.random() * 600
+      }
+    ).onfinish = () => f.remove();
+
+  }
+}
+
+// ==========================================
+// FIT TEXT ON SCREEN
+// ==========================================
+
+function fit(el) {
+
+  const t = el.querySelector(".txt");
+
+  if (!t || !el.clientHeight) return;
+
+  let s = Math.min(60, innerHeight * .11, innerWidth * .08);
+
+  t.style.fontSize = s + "px";
+
+  while (s > 7 && el.scrollHeight > el.clientHeight) {
+
+    s -= 1;
+
+    t.style.fontSize = s + "px";
+  }
+}
+
+const refit = () => {
+  [...$("slide").children].forEach(fit);
+};
+
+addEventListener("resize", refit);
+
+document.fonts.ready.then(refit);
+
+document.fonts.addEventListener("loadingdone", refit);
+
+// ==========================================
+// SLIDESHOW
+// ==========================================
+
+function showSlide(dir = 1) {
+
+  const list = NAMES
+    .map((n, i) => [n, cards["p" + i]])
+    .filter(x => x[1]);
+
+  if (!list.length) {
+
+    shown = "";
+
+    $("slide").textContent = "Поздравлений пока нет.";
+
+    return;
+  }
+
+  slide = (slide + list.length) % list.length;
+
+  const [n, c] = list[slide];
+
+  const key = n + c.text;
+
+  if (key === shown) return;
+
+  const first = !shown;
+
+  const box = $("slide");
+
+  const el = card(c, n);
+
+  shown = key;
+  since = Date.now();
+
+  if (String(c.text).length > 160) {
+    el.classList.add("long");
+  }
+
+  if (
+    first ||
+    matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) {
+
+    box.replaceChildren(el);
+
+    fit(el);
+
+    return;
+  }
+
+  while (box.children.length > 1) {
+    box.firstElementChild.remove();
+  }
+
+  const old = box.firstElementChild;
+
+  const opt = {
+    duration: 1100,
+    easing: "ease-in-out",
+    fill: "both"
+  };
+
+  box.append(el);
+
+  fit(el);
+
+  el.animate(
+    [
+      { transform: `translateX(${dir * 105}%)` },
+      { transform: "none" }
+    ],
+    opt
+  );
+
+  if (old) {
+
+    old.animate(
+      [
+        { transform: "none" },
+        {
+          transform: `translateX(${-dir * 105}%)`,
+          opacity: 0
+        }
+      ],
+      opt
+    ).onfinish = () => old.remove();
+
+  }
+
+  flurry(dir);
+}
+
+// ==========================================
+// UPDATE INTERFACE
+// ==========================================
+
+function view() {
+
+  const s = isShow();
+
+  if (
+    me !== null &&
+    cards["p" + me] &&
+    !sending
+  ) {
+
+    me = null;
+
+    $("status").textContent =
+      "Поздравление от этого имени уже отправлено.";
+  }
+
+  [...$("names").children].forEach((b, i) => {
+    b.hidden = !!cards["p" + i];
+  });
+
+  $("show").hidden = !ready || !s;
+
+  $("pick").hidden =
+    !ready || s || done || me !== null;
+
+  $("done").hidden =
+    !ready || s || !done;
+
+  $("edit").hidden =
+    !ready || s || me === null;
+
+  document.body.classList.toggle(
+    "editing",
+    !$("edit").hidden
+  );
+}
+
+// ==========================================
+// COUNTDOWN
+// ==========================================
+
+function tick() {
+
+  const t = Math.max(
+    0,
+    Math.floor((MIDNIGHT - Date.now()) / 1000)
+  );
+
+  $("clock").textContent = t
+    ? `До Нового года: ${Math.floor(t / 3600)} ч ${Math.floor(t / 60) % 60} мин ${t % 60} с`
+    : "Новый год наступил! 🎆";
+
+  if (isShow() && $("show").hidden && ready) {
+
+    view();
+
+    showSlide();
+  }
+}
+
+// ==========================================
+// NAME BUTTONS
+// ==========================================
+
+NAMES.forEach((n, i) => {
+
+  btn("names", n, () => open(i));
+
+});
+
+// ==========================================
+// THEME BUTTONS
+// ==========================================
+
+THEMES.forEach((n, i) => {
+
+  const b = btn(
+    "themes",
+    THEME_ICONS[i],
+    () => {
+      theme = i;
+      preview();
+    }
+  );
+
+  b.className = "t" + i;
+
+  b.setAttribute("aria-label", n);
+
+});
+
+// ==========================================
+// EDITOR NAVIGATION
+// ==========================================
+
+function go(n) {
+
+  [1, 2, 3].forEach(k => {
+    $("s" + k).hidden = k !== n;
+  });
+
+  $("msg").textContent = "";
+
+  preview();
+
+  scrollTo(0, 0);
+}
+
+$("to1").onclick = () => go(1);
+
+$("to2").onclick = () => {
+
+  if ($("text").value.trim()) {
+    go(2);
+  } else {
+    $("msg").textContent =
+      "Сначала напишите поздравление.";
+  }
+
+};
+
+$("to3").onclick = () => go(3);
+
+$("again").onclick = () => go(2);
+
+$("text").oninput = preview;
+
+$("back").onclick = () => {
+
+  me = null;
+
+  view();
+};
+
+// ==========================================
+// SAVE POSTCARD TO FIREBASE
+// ==========================================
+
+$("save").onclick = async () => {
+
+  if (isShow()) {
+    return view();
+  }
+
+  const text = $("text").value.trim();
+
+  if (!text) {
+
+    $("msg").textContent =
+      "Сначала напишите поздравление.";
+
+    return;
+  }
+
+  if (sending || me === null) return;
+
+  sending = true;
+
+  $("save").disabled = true;
+
+  const i = me;
+
+  const data = {
+    text,
+    theme,
+    deco,
+    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+  };
+
+  try {
+
+    const ref = db.doc("cards/p" + i);
+
+    // Транзакция предотвращает повторную отправку
+    // при одновременных запросах.
+
+    await db.runTransaction(async transaction => {
+
+      const old = await transaction.get(ref);
+
+      if (old.exists) {
+        throw new Error("ALREADY_SENT");
+      }
+
+      transaction.set(ref, data);
+
+    });
+
+    cards["p" + i] = data;
+
+    me = null;
+
+    done = true;
+
+    $("status").textContent = "";
+
+    view();
+
+  } catch (e) {
+
+    if (e.message === "ALREADY_SENT") {
+
+      $("msg").textContent =
+        "От этого имени открытка уже отправлена.";
+
+      me = null;
+
+      view();
+
+    } else {
+
+      $("msg").textContent =
+        "Не удалось отправить. Проверьте интернет и попробуйте ещё раз.";
+
+    }
+
+  } finally {
+
+    sending = false;
+
+    $("save").disabled = false;
+
+  }
+
+};
+
+// ==========================================
+// SLIDESHOW CONTROLS
+// ==========================================
+
+$("stop").onclick = () => {
+
+  paused = !paused;
+
+  $("stop").textContent = paused ? "Продолжить" : "Пауза";
+
+};
+
+$("show").onpointerdown = e => {
+
+  startX = e.clientX;
+
+};
+
+$("show").onpointerup = e => {
+
+  if (startX === null) return;
+
+  const dx = e.clientX - startX;
+
+  startX = null;
+
+  if (Math.abs(dx) > 50) {
+
+    const dir = dx < 0 ? 1 : -1;
+
+    slide += dir;
+
+    showSlide(dir);
+
+  }
+
+};
+
+// ==========================================
+// KEYBOARD NAVIGATION
+// ==========================================
+
+addEventListener("keydown", e => {
+
+  const dir =
+    e.key === "ArrowRight" ? 1 :
+    e.key === "ArrowLeft" ? -1 : 0;
+
+  if (dir && !$("show").hidden) {
+
+    slide += dir;
+
+    showSlide(dir);
+
+  }
+
+});
+
+// ==========================================
+// AUTOMATIC SLIDESHOW
+// ==========================================
+
+setInterval(() => {
+
+  if (
+    !$("show").hidden &&
+    !paused &&
+    Date.now() - since >= 10000
+  ) {
+
+    slide++;
+
+    showSlide();
+
+  }
+
+}, 500);
+
+// ==========================================
+// HASH PREVIEW
+// ==========================================
+
+addEventListener("hashchange", () => {
+
+  view();
+
+  showSlide();
+
+});
+
+// ==========================================
+// BACKGROUND SNOW
+// ==========================================
+
+for (let i = 0; i < 30; i++) {
+
+  const f = document.createElement("span");
+
+  f.className = "snow";
+
+  f.textContent = "❄";
+
+  f.style.left = Math.random() * 97 + "vw";
+
+  f.style.animationDuration =
+    7 + Math.random() * 9 + "s";
+
+  f.style.animationDelay =
+    -Math.random() * 12 + "s";
+
+  document.body.append(f);
+
+}
+
+// ==========================================
+// START APPLICATION
+// ==========================================
+
+tick();
+
+(async () => {
+
+  const fail =
+    "Не удалось загрузить открытки. Проверьте интернет и откройте сайт снова.";
+
+  try {
+
+    firebase.initializeApp(firebaseConfig);
+
+    db = firebase.firestore();
+
+  } catch (e) {
+
+    db = null;
+
+  }
+
+  if (!db) {
+
+    $("status").textContent = fail;
+
+    return;
+  }
+
+  // Получаем все открытки из Firestore
+  // и автоматически обновляем интерфейс.
+
+  db.collection("cards").onSnapshot(
+
+    q => {
+
+      cards = {};
+
+      q.docs.forEach(d => {
+
+        cards[d.id] = d.data();
+
+      });
+
+      ready = true;
+
+      $("status").textContent = "";
+
+      view();
+
+      if (isShow()) {
+        showSlide();
+      }
+
+    },
+
+    error => {
+
+      console.error("Firebase error:", error);
+
+      $("status").textContent = fail;
+
+    }
+
+  );
+
+})();
+
+</script>
+
+</body>
+</html>
